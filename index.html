@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Груминг собак и кошек в Томске — Чёлка</title>
+<meta name="description" content="Груминг-студия в Томске: комплекс, экспресс-линька, гигиена, тримминг. Посчитайте цену для своей породы и выберите свободное время на сайте.">
+<meta name="theme-color" content="#17191c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Forum&family=Geologica:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 40 24">
+    <path d="M4 20C6 9 13 3 22 3c6 0 11 3 14 8-5-2-9-2-13 0 3 1 5 3 6 6-5-3-11-3-16 0 1-2 3-4 5-5-6 0-10 3-14 8z" fill="currentColor"/>
+  </symbol>
+</svg>
+
+<header class="top" id="top">
+  <a class="brand" href="#top" aria-label="Чёлка, на главную">
+    <svg class="brand-mark"><use href="#mark"/></svg>
+    <span class="brand-name">Чёлка</span>
+  </a>
+  <nav class="nav" aria-label="Разделы">
+    <a href="#calc">Цена и время</a>
+    <a href="#inc">Что входит</a>
+    <a href="#works">Работы</a>
+    <a href="#reviews">Отзывы</a>
+  </nav>
+  <a class="top-phone" href="tel:+79000000000">+7 900 000-00-00</a>
+</header>
+
+<main>
+
+<section class="hero">
+  <img class="hero-img" src="img/hero.jpg" alt="Мастер подстригает мордочку белому пуделю" fetchpriority="high">
+  <div class="hero-shade"></div>
+  <div class="hero-body">
+    <h1>Груминг собак<br>и кошек в Томске</h1>
+    <p class="hero-lead">Три мастера, никакой седации и спешки. Посчитайте цену для своей породы и выберите свободное время прямо здесь, без переписки в директе.</p>
+    <p class="hero2-price"><b>от 2&nbsp;500&nbsp;₽</b> комплекс для шпица, для самоеда — от 7&nbsp;000&nbsp;₽</p>
+    <div class="hero-actions">
+      <a class="btn btn-lamp" href="#calc">Посчитать и записаться</a>
+      <a class="btn btn-ghost" href="#works">Наши работы</a>
+    </div>
+    <a class="hero-rating" href="#reviews"><b>5,0</b> в 2ГИС, 214 отзывов</a>
+  </div>
+</section>
+
+<section class="calc cc" id="calc" aria-labelledby="calc-title">
+  <div class="wrap">
+    <div class="calc-head">
+      <h2 id="calc-title">Цена и свободное время</h2>
+      <p>Выберите, кого ведёте и что нужно сделать. Покажем вилку цены, сколько это займёт и когда мастер свободен.</p>
+    </div>
+
+    <div class="cc-grid">
+      <div class="cc-form">
+        <fieldset class="cc-block">
+          <legend>Кто придёт</legend>
+          <div class="gr-pets" id="pets">
+            <label class="gr-chip"><input type="radio" name="pet" value="dog" checked><span><b>Собака</b></span></label>
+            <label class="gr-chip"><input type="radio" name="pet" value="cat"><span><b>Кошка</b></span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="cc-block" id="sizeBlock">
+          <legend>Размер</legend>
+          <div class="gr-sizes" id="sizes"></div>
+        </fieldset>
+
+        <fieldset class="cc-block">
+          <legend>Шерсть</legend>
+          <div class="gr-coats" id="coats"></div>
+        </fieldset>
+
+        <fieldset class="cc-block">
+          <legend>Что сделать</legend>
+          <div class="cc-types gr-services" id="services"></div>
+        </fieldset>
+
+        <fieldset class="cc-block">
+          <legend>Если нужно</legend>
+          <div class="gr-extras" id="extras"></div>
+        </fieldset>
+
+        <fieldset class="cc-block gr-when">
+          <legend>Когда удобно</legend>
+          <div class="gr-days" id="days"></div>
+          <div class="gr-slots" id="slots"></div>
+          <p class="inc-hint" id="slotsNote"></p>
+        </fieldset>
+      </div>
+
+      <aside class="total cc-total" aria-live="polite">
+        <ul class="total-lines" id="totalLines"></ul>
+        <div class="total-sum"><span>Цена</span><strong id="totalSum"></strong></div>
+        <p class="cc-crew" id="crew"></p>
+        <p class="gr-picked" id="slotPicked"></p>
+        <p class="total-note">Точную цену мастер скажет, когда посмотрит шерсть: всё решают колтуны и характер. Выше верхней границы не бывает.</p>
+        <a class="btn btn-lamp btn-wide" href="#lead" id="sendCalc">Записаться</a>
+      </aside>
+    </div>
+
+    <div class="inc" id="inc">
+      <h3 id="incTitle"></h3>
+      <div class="inc-cols" id="incCols"></div>
+      <p class="inc-hint" id="incHint"></p>
+    </div>
+  </div>
+</section>
+
+<section class="master" aria-labelledby="master-title">
+  <div class="wrap master-grid">
+    <img class="master-photo" src="img/master.jpg" alt="Дарья Лаптева стрижёт пуделя" loading="lazy">
+    <div class="master-text">
+      <h2 id="master-title">Кто стрижёт</h2>
+      <p>Меня зовут Дарья Лаптева, стригу с 2018 года. Начинала дома со своего пуделя, сейчас у нас студия на Учебной и три мастера: я, Вика и Настя. Вика работает с кошками и пугливыми собаками, Настя — с крупными и тримингом.</p>
+      <p>Мы не даём успокоительные и не фиксируем собаку силой. Если питомец боится, делаем перерывы и разрешаем вам остаться рядом. Первый раз лучше прийти на гигиену: познакомиться со столом и феном без долгой стрижки.</p>
+      <ul class="master-facts">
+        <li>Косметика под тип шерсти: Iv San Bernard, Artero, для кошек — отдельная линейка</li>
+        <li>Инструмент дезинфицируем после каждой собаки, у кошек свой стол</li>
+        <li>Если стрижка не понравилась, поправим бесплатно в течение недели</li>
+      </ul>
+      <p class="master-sign">Дарья, <a href="tel:+79000000000">+7 900 000-00-00</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="canvas" aria-labelledby="extra-title">
+  <div class="wrap">
+    <div class="extra" style="margin-top:0;border-top:0;padding-top:0">
+      <h3 id="extra-title">Честно, до записи</h3>
+      <ul>
+        <li><b>Шпицев и хаски налысо не бреем</b>двойная шерсть может потом не отрасти. Покажем, как сделать аккуратно и коротко без машинки.</li>
+        <li><b>Щенков — после прививок</b>через две недели после последней. Первый раз советуем короткую гигиену, чтобы привык.</li>
+        <li><b>С раздражением или ранками на коже</b>сначала к ветеринару: косметика может сделать хуже. Возьмём со справкой.</li>
+        <li><b>Если колтуны сплошные</b>расчёсывать через боль не будем. Предложим короткую стрижку, а шерсть отрастёт за пару месяцев.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="works" id="works" aria-labelledby="works-title">
+  <div class="wrap">
+    <h2 id="works-title">Как это выглядит</h2>
+    <div class="works-grid">
+      <figure class="work work-tall"><img src="img/work-bichon.jpg" alt="Бишон фризе после стрижки" loading="lazy">
+        <figcaption><b>Бишон Луи, комплекс</b><span>стрижка «облачком», 2 часа</span><em>3 200 ₽</em></figcaption></figure>
+      <figure class="work"><img src="img/work-poodle.jpg" alt="Мастер расчёсывает белого шпица" loading="lazy">
+        <figcaption><b>Шпиц Снежок, комплекс</b><span>Настя, стрижка «под мишку» ножницами</span><em>3 000 ₽</em></figcaption></figure>
+      <figure class="work"><img src="img/work-spitz.jpg" alt="Шпиц в полотенце после мытья" loading="lazy">
+        <figcaption><b>Шпиц Боня, экспресс-линька</b><span>вычесали полный пакет подшёрстка</span><em>2 300 ₽</em></figcaption></figure>
+      <figure class="work"><img src="img/work-bath.jpg" alt="Мытьё французского бульдога" loading="lazy">
+        <figcaption><b>Француз Тайсон, мытьё</b><span>короткая шерсть, чистка складок</span><em>1 400 ₽</em></figcaption></figure>
+      <figure class="work work-tall"><img src="img/work-yorkie.jpg" alt="Йоркширский терьер после стрижки" loading="lazy">
+        <figcaption><b>Йорк Марси, комплекс</b><span>колтуны за ушами, без стрижки налысо</span><em>3 000 ₽</em></figcaption></figure>
+      <figure class="work work-wide"><img src="img/work-cat.jpg" alt="Мастер расчёсывает длинношёрстную кошку" loading="lazy">
+        <figcaption><b>Кошка Ириска, экспресс-линька</b><span>Вика, колтуны на животе, 1 час 40 минут</span><em>3 400 ₽</em></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="day" aria-labelledby="day-title">
+  <div class="wrap day-grid">
+    <div class="day-head">
+      <h2 id="day-title">Как проходит комплекс</h2>
+      <p class="section-lead">На примере шпица с подшёрстком. Собаку можно оставить и забрать по сообщению, когда будет готова.</p>
+      <img class="day-photo" src="img/install.jpg" alt="Мокрая собака после мытья" loading="lazy">
+    </div>
+    <ol class="day-list">
+      <li><time>11:00</time><p>Знакомимся, смотрим шерсть и кожу. Показываете фото стрижки, которая нравится, — договариваемся о длине.</p></li>
+      <li><time>11:10</time><p>Когти, уши, лапы. С этого начинаем, пока собака спокойная.</p></li>
+      <li><time>11:30</time><p>Мытьё в два захода: шампунь под тип шерсти и кондиционер. Вода тёплая, в уши не попадает.</p></li>
+      <li><time>12:00</time><p>Сушка компрессором и вычёс подшёрстка. Самая долгая часть, со шпица уходит полный пакет шерсти.</p></li>
+      <li><time>12:50</time><p>Стрижка ножницами: лапы, штаны, «воротник». Делаем перерывы, если собака устала.</p></li>
+      <li><time>13:30</time><p>Пишем вам в WhatsApp с фото. Оплата на месте картой, переводом или наличными.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="reviews" id="reviews" aria-labelledby="reviews-title">
+  <div class="wrap">
+    <div class="reviews-head">
+      <h2 id="reviews-title">Отзывы из 2ГИС</h2>
+      <a class="reviews-all" href="#">Все 214 отзывов</a>
+    </div>
+    <div class="reviews-list">
+      <article class="review">
+        <header><b>Ольга К.</b><span class="stars" aria-label="5 из 5">★★★★★</span><time>24 ноября</time></header>
+        <p>Наша шпицевая девочка боится фена до истерики, в двух салонах нас развернули. Настя сушила её почти час, с перерывами и вкусняшками. Забрали спокойную и пушистую. Цена совпала с тем, что посчитали на сайте.</p>
+      </article>
+      <article class="review">
+        <header><b>Максим</b><span class="stars" aria-label="5 из 5">★★★★★</span><time>9 ноября</time></header>
+        <p>Водим самоеда на экспресс-линьку раз в два месяца. Шерсти дома стало в разы меньше. Записываюсь прямо на сайте, вижу свободное время, не надо никому писать.</p>
+      </article>
+      <article class="review">
+        <header><b>Анастасия Р.</b><span class="stars" aria-label="5 из 5">★★★★★</span><time>30 октября</time></header>
+        <p>Стригли британца с колтунами по всему животу. Вика всё сделала аккуратно, без царапин, кот после неё даже не обиделся. Отдельный кошачий стол — большой плюс, собаками не пахнет.</p>
+        <div class="reply"><b>Ответ владельца</b><p>Анастасия, спасибо! Ждём Бублика через пару месяцев на вычёс. Дарья</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq" aria-labelledby="faq-title">
+  <div class="wrap wrap-narrow">
+    <h2 id="faq-title">Что спрашивают перед записью</h2>
+    <details><summary>Можно остаться рядом?</summary><p>Да. Многим собакам спокойнее, когда хозяин рядом. Если питомец при вас нервничает больше, предложим подождать в кафе напротив, напишем, когда будет готово.</p></details>
+    <details><summary>Даёте успокоительные?</summary><p>Нет, никогда. Если собака боится, работаем медленнее, с перерывами, вдвоём. Это доплата 500 ₽ за дополнительное время.</p></details>
+    <details><summary>Почему цена «от и до»?</summary><p>Точная цена зависит от колтунов и того, как питомец держится на столе. Мастер называет итог до начала работы. Выше верхней границы калькулятора не бывает.</p></details>
+    <details><summary>С какого возраста можно щенка?</summary><p>Через две недели после последней прививки. Первый раз советуем гигиену на 30 минут: щенок привыкает к столу, фену и рукам мастера.</p></details>
+    <details><summary>Стрижёте кошек?</summary><p>Да, у кошек свой стол и свой мастер — Вика. Кошку можно привести в переноске, без поводка.</p></details>
+    <details><summary>Как часто нужно приходить?</summary><p>Пуделям, бишонам, йоркам — раз в 1–1,5 месяца. Шпицам и хаски на экспресс-линьку — раз в 2–3 месяца, особенно весной и осенью.</p></details>
+  </div>
+</section>
+
+<section class="lead" id="lead" aria-labelledby="lead-title">
+  <div class="wrap lead-grid">
+    <div class="lead-text">
+      <h2 id="lead-title">Записаться на груминг</h2>
+      <p>Оставьте телефон, Дарья подтвердит время в течение часа. Работаем с 10 до 20 без выходных.</p>
+      <dl class="contacts">
+        <div><dt>Телефон</dt><dd><a href="tel:+79000000000">+7 900 000-00-00</a></dd></div>
+        <div><dt>Написать</dt><dd><a href="https://wa.me/79000000000">WhatsApp</a> или <a href="https://t.me/">Telegram</a></dd></div>
+        <div><dt>Адрес</dt><dd>Томск, ул. Учебная, 42, вход со двора</dd></div>
+      </dl>
+    </div>
+
+    <form class="form" id="leadForm" novalidate>
+      <div class="calc-card" id="calcCard" hidden>
+        <span>Ваш расчёт</span>
+        <b id="calcCardText"></b>
+        <button type="button" class="link" id="calcCardRemove">Убрать</button>
+      </div>
+      <label class="input">Как к вам обращаться
+        <input name="name" autocomplete="name" placeholder="Имя">
+      </label>
+      <label class="input">Телефон
+        <input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 900 000-00-00" required>
+        <span class="err" id="phoneErr" role="alert"></span>
+      </label>
+      <label class="input">Кличка и порода
+        <input name="pet" placeholder="Например, Боня, шпиц, 3 года">
+      </label>
+      <label class="input">Когда удобно
+        <input name="date" placeholder="Выберите время в расчёте или напишите своё">
+      </label>
+      <button class="btn btn-lamp btn-wide" type="submit">Записаться</button>
+      <p class="form-note">Нажимая кнопку, вы соглашаетесь на <a href="privacy.html">обработку телефона</a> для подтверждения записи.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <a class="brand" href="#top"><svg class="brand-mark"><use href="#mark"/></svg><span class="brand-name">Чёлка</span></a>
+    <span>ИП Лаптева Дарья Андреевна, ИНН 700000000000</span>
+    <a href="privacy.html">Политика конфиденциальности</a>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn btn-ghost" href="tel:+79000000000">Позвонить</a>
+  <a class="btn btn-lamp" href="#calc">Записаться</a>
+</div>
+
+<div class="done" id="done" hidden>
+  <div class="done-box" role="dialog" aria-modal="true" aria-labelledby="done-title">
+    <h3 id="done-title">Заявка у Дарьи</h3>
+    <p>Она подтвердит время в течение часа.</p>
+    <div class="tg" aria-label="Так заявка приходит владельцу в Telegram">
+      <div class="tg-head"><span class="tg-ava"><svg><use href="#mark"/></svg></span><b>Записи Чёлка</b><small>бот</small></div>
+      <div class="tg-msg" id="tgMsg"></div>
+      <div class="tg-btns"><span>Подтвердить</span><span>Перенести</span></div>
+      <p class="tg-cap">Так запись выглядит у владельца в Telegram</p>
+    </div>
+    <button class="btn btn-lamp btn-wide" type="button" id="doneClose">Хорошо</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
